@@ -51,7 +51,7 @@ const ceremony = Date.parse(timer.dataset.ceremony);
 function updateCountdown() {
   const minutes = Math.ceil((ceremony - Date.now()) / 60000);
   if (minutes <= 0) {
-    timer.parentElement.firstElementChild.textContent = 'Caitlin & Matthew';
+    timer.nextElementSibling.textContent = 'Caitlin & Matthew';
     timer.textContent = 'Just married! ♥';
     return;
   }
