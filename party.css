@@ -98,3 +98,5 @@ footer { flex-wrap:wrap; }
   .album .first { transform:rotate(calc(-10deg - var(--fan, 0deg))); }
   .album .second { transform:rotate(calc(8deg + var(--fan, 0deg))); }
 }
+.album .first { transform-origin: bottom left; }
+.album .second { transform-origin: bottom right; }
