@@ -61,7 +61,7 @@ summary { cursor:pointer; font-weight:650; }
   place-items: center;
   width: 1.55em;
   height: 1.55em;
-  background: #f6ddd5;
+  background: var(--paper);
   color: #754851;
   border-radius: 44% 51% 46% 52%;
   transform: rotate(-12deg);
