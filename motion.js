@@ -8,6 +8,9 @@ function tilt(x, y) {
   const dy = Math.max(-6, Math.min(6, y));
   album.style.setProperty('--x', dx + 'px');
   album.style.setProperty('--y', dy + 'px');
+  const phase = (dx + dy * .6) * Math.PI / 7;
+  album.style.setProperty('--orbit-x', Math.sin(phase) * 6 + 'px');
+  album.style.setProperty('--orbit-y', (1 - Math.cos(phase)) * 4 + 'px');
   album.style.setProperty('--star-angle', (dx + dy * .45) + 'deg');
   album.style.setProperty('--star-light', 1 + Math.hypot(dx, dy) * .035);
 }
@@ -62,3 +65,16 @@ function updateCountdown() {
   setTimeout(updateCountdown, 60000 - Date.now() % 60000 + 25);
 }
 updateCountdown();
+
+let scrollFrame = 0;
+function updatePhotoFan() {
+  scrollFrame = 0;
+  const progress = Math.min(1, Math.max(0, -hero.getBoundingClientRect().top / hero.offsetHeight));
+  album.style.setProperty('--fan', progress * 4 + 'deg');
+}
+function queuePhotoFan() {
+  if (!reduced.matches && !scrollFrame) scrollFrame = requestAnimationFrame(updatePhotoFan);
+}
+window.addEventListener('scroll', queuePhotoFan, { passive:true });
+window.addEventListener('resize', queuePhotoFan);
+queuePhotoFan();

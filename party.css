@@ -89,6 +89,12 @@ footer { flex-wrap:wrap; }
   .album .star {
     rotate: var(--star-angle, 0deg);
     filter: brightness(var(--star-light, 1));
-    transition: rotate .38s ease-out, filter .38s ease-out;
+    translate: var(--orbit-x, 0px) var(--orbit-y, 0px);
+    transition: rotate .38s ease-out, translate .38s ease-out, filter .38s ease-out;
   }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .album .first { transform:rotate(calc(-10deg - var(--fan, 0deg))); }
+  .album .second { transform:rotate(calc(8deg + var(--fan, 0deg))); }
 }
