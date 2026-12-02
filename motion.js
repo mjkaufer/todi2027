@@ -41,3 +41,20 @@ if (window.isSecureContext && window.DeviceOrientationEvent && matchMedia('(poin
     } catch { button.textContent = 'Tilt unavailable'; }
   });
 }
+
+const timer = document.querySelector('[data-ceremony]');
+const ceremony = Date.parse(timer.dataset.ceremony);
+function updateCountdown() {
+  const minutes = Math.ceil((ceremony - Date.now()) / 60000);
+  if (minutes <= 0) {
+    timer.parentElement.firstElementChild.textContent = 'Caitlin & Matthew';
+    timer.textContent = 'Just married! ♥';
+    return;
+  }
+  const days = Math.floor(minutes / 1440);
+  const hours = Math.floor(minutes / 60) % 24;
+  const remainder = minutes % 60;
+  timer.textContent = days + (days === 1 ? ' day' : ' days') + ' · ' + hours + ' hr · ' + remainder + ' min';
+  setTimeout(updateCountdown, 60000 - Date.now() % 60000 + 25);
+}
+updateCountdown();
