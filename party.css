@@ -1,4 +1,4 @@
-*{box-sizing:border-box}body{--paper:#fff5ce;--ink:#273396;--accent:#bd3546;background:var(--paper);color:var(--ink);margin:0;font-family:system-ui,sans-serif}nav,main,footer{width:min(90%,80rem);margin:auto}nav,footer,nav div{display:flex;align-items:center;justify-content:space-between}nav{padding:1rem 0;border-bottom:1px solid}nav div{gap:clamp(1rem,3vw,3rem)}a{color:inherit;text-decoration:none}nav div a:hover{text-decoration:underline}a:focus-visible{outline:3px dashed var(--accent);outline-offset:5px}.monogram{font:bold italic 2rem Georgia}.monogram span{color:var(--accent);font-size:1rem}main{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:clamp(2rem,6vw,6rem) 0;gap:2%}.place{font:italic clamp(1.5rem,3vw,2.6rem) Georgia;color:var(--accent);margin:0 0 1.3rem}h1{font:800 clamp(3.4rem,7.6vw,7.6rem)/.89 'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.075em;margin:0}h1 i{font:italic .8em Georgia;color:var(--accent)}.date{margin:1.75rem 0;font-weight:600}.reply{display:inline-flex;align-items:center;gap:1rem;position:relative;overflow:hidden;background:var(--ink);color:var(--paper);border-radius:3rem;padding:.85rem 1.45rem;font-weight:650}.album{position:relative;aspect-ratio:1;isolation:isolate}.album figure{position:absolute;margin:0;background:#fffdf6;padding:2% 2% 6%;box-shadow:0 .6rem 1.3rem #35261329}.first{width:58%;left:5%;top:6%;transform:rotate(-10deg)}.second{width:53%;right:3%;bottom:5%;transform:rotate(8deg)}img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.ribbon{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:-1}.ribbon path{fill:none;stroke:var(--accent);stroke-width:4;stroke-linecap:round;stroke-dasharray:1;animation:draw 2.2s ease-out}.heart,.star{position:absolute;color:var(--accent);line-height:1}.heart{font-size:clamp(3.2rem,7vw,7rem);left:39%;top:45%;transform:rotate(-16deg)}.star{font-size:clamp(3rem,6vw,6rem);right:10%;top:3%;animation:twinkle 2.5s ease-in-out 2}footer{padding:1.1rem 0;border-top:1px solid;gap:1rem;font:italic 1rem Georgia}@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes sheen{0%,65%{left:-50%}95%,100%{left:120%}}@keyframes twinkle{50%{transform:scale(.72) rotate(14deg)}}@media(max-width:700px){main{grid-template-columns:1fr;padding-top:2.5rem}h1{font-size:clamp(3.6rem,13vw,5.6rem)}.album{width:min(100%,25rem);margin:auto}.date{margin:1rem 0}footer{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){*,*:after{animation:none!important}}
+*{box-sizing:border-box}body{--paper:#fff5ce;--ink:#273396;--accent:#bd3546;background:var(--paper);color:var(--ink);margin:0;font-family:system-ui,sans-serif}nav,main,footer{width:min(90%,80rem);margin:auto}nav,footer,nav div{display:flex;align-items:center;justify-content:space-between}nav{padding:1rem 0;border-bottom:1px solid}nav div{gap:clamp(1rem,3vw,3rem)}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px dashed var(--accent);outline-offset:5px}.monogram{font:bold italic 2rem Georgia}.monogram span{color:var(--accent);font-size:1rem}main{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:clamp(2rem,6vw,6rem) 0;gap:2%}.place{font:italic clamp(1.5rem,3vw,2.6rem) Georgia;color:var(--accent);margin:0 0 1.3rem}h1{font:800 clamp(3.4rem,7.6vw,7.6rem)/.89 'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.075em;margin:0}h1 i{font:italic .8em Georgia;color:var(--accent)}.date{margin:1.75rem 0;font-weight:600}.reply{display:inline-flex;align-items:center;gap:1rem;position:relative;overflow:hidden;background:var(--ink);color:var(--paper);border-radius:3rem;padding:.85rem 1.45rem;font-weight:650}.album{position:relative;aspect-ratio:1;isolation:isolate}.album figure{position:absolute;margin:0;background:#fffdf6;padding:2% 2% 6%;box-shadow:0 .6rem 1.3rem #35261329}.first{width:58%;left:5%;top:6%;transform:rotate(-10deg)}.second{width:53%;right:3%;bottom:5%;transform:rotate(8deg)}img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.ribbon{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:-1}.ribbon path{fill:none;stroke:var(--accent);stroke-width:4;stroke-linecap:round;stroke-dasharray:1;animation:draw 2.2s ease-out}.heart,.star{position:absolute;color:var(--accent);line-height:1}.heart{font-size:clamp(3.2rem,7vw,7rem);left:39%;top:45%;transform:rotate(-16deg)}.star{font-size:clamp(3rem,6vw,6rem);right:10%;top:3%;animation:twinkle 2.5s ease-in-out 2}footer{padding:1.1rem 0;border-top:1px solid;gap:1rem;font:italic 1rem Georgia}@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes sheen{0%,65%{left:-50%}95%,100%{left:120%}}@keyframes twinkle{50%{transform:scale(.72) rotate(14deg)}}@media(max-width:700px){main{grid-template-columns:1fr;padding-top:2.5rem}h1{font-size:clamp(3.6rem,13vw,5.6rem)}.album{width:min(100%,25rem);margin:auto}.date{margin:1rem 0}footer{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){*,*:after{animation:none!important}}
 
 body { --paper:#e9e8da; --ink:#62494a; --accent:#865d53; }
 main { display:block; padding:0; }
@@ -106,4 +106,26 @@ footer { flex-wrap:wrap; }
     scale: calc(1 + .3 * var(--scroll-progress, 0));
     opacity: calc(1 - .2 * var(--scroll-progress, 0));
   }
+}
+
+nav div a[href^="#"] {
+  position: relative;
+}
+nav div a[href^="#"]::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  inset: auto 0 -.22em;
+  height: .27em;
+  border-bottom: 2px solid var(--accent);
+  border-radius: 0 0 50% 45%;
+  transform: rotate(-2deg) scaleX(0);
+  transform-origin: left center;
+  transition: transform 240ms cubic-bezier(.2,.8,.3,1);
+}
+nav div a[href^="#"]:is(:hover, :focus-visible)::after {
+  transform: rotate(-2deg) scaleX(1);
+}
+@media (prefers-reduced-motion: reduce) {
+  nav div a[href^="#"]::after { transition: none; }
 }
