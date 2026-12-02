@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Caitlin &amp; Matthew | Todi, Italy</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f8f4eb; color: #25362c; font: 1rem/1.55 system-ui, sans-serif; }
+  main { width: min(68rem, 100% - 2rem); margin: auto; text-align: center; }
+  nav { display: flex; justify-content: center; flex-wrap: wrap; gap: .75rem 1.7rem; padding: 1.5rem 0; border-bottom: 1px solid #b7bcae; }
+  a { color: inherit; text-underline-offset: .2em; }
+  a:focus-visible { outline: 3px solid #9b542e; outline-offset: 4px; }
+  header { padding: clamp(2.5rem, 8vw, 6rem) 0 2rem; }
+  h1, h2 { font-family: Georgia, serif; font-weight: normal; }
+  h1 { font-size: clamp(2.7rem, 8vw, 6.4rem); line-height: 1; margin: .45em 0 .25em; }
+  h2 { font-size: 2.5rem; margin: 0 0 .5rem; }
+  .photos { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(.5rem, 2vw, 1.5rem); }
+  img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+  section { padding: 3rem 0 4rem; }
+  .button { display: inline-block; padding: .75rem 1.5rem; color: white; background: #25362c; text-decoration: none; }
+  .button:hover { background: #3c5345; }
+</style>
+<main>
+  <nav aria-label="Wedding">
+    <a href="https://www.zola.com/wedding/todi2027/event">Schedule</a>
+    <a href="https://www.zola.com/wedding/todi2027/travel">Travel</a>
+    <a href="https://www.zola.com/wedding/todi2027/faq">FAQs</a>
+    <a href="#rsvp">RSVP</a>
+  </nav>
+  <header>
+    <p>Todi, Italy</p>
+    <h1>Caitlin &amp; Matthew</h1>
+    <p><time datetime="2027-08-14">August 14, 2027</time></p>
+  </header>
+  <div class="photos">
+    <img src="photos/01.jpg" alt="Caitlin and Matthew’s first wedding website photo">
+    <img src="photos/02.jpg" alt="Caitlin and Matthew’s second wedding website photo">
+  </div>
+  <section id="rsvp" aria-labelledby="rsvp-title">
+    <h2 id="rsvp-title">RSVP</h2>
+    <a class="button" href="https://www.zola.com/wedding/todi2027/rsvp">RSVP on Zola</a>
+  </section>
+</main>
+</html>
