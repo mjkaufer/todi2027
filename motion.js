@@ -4,8 +4,12 @@ const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const fine = matchMedia('(pointer: fine)');
 let lastSpark = 0;
 function tilt(x, y) {
-  album.style.setProperty('--x', Math.max(-6, Math.min(6, x)) + 'px');
-  album.style.setProperty('--y', Math.max(-6, Math.min(6, y)) + 'px');
+  const dx = Math.max(-6, Math.min(6, x));
+  const dy = Math.max(-6, Math.min(6, y));
+  album.style.setProperty('--x', dx + 'px');
+  album.style.setProperty('--y', dy + 'px');
+  album.style.setProperty('--star-angle', (dx + dy * .45) + 'deg');
+  album.style.setProperty('--star-light', 1 + Math.hypot(dx, dy) * .035);
 }
 hero.addEventListener('pointermove', event => {
   if (reduced.matches || !fine.matches || event.pointerType !== 'mouse') return;

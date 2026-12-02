@@ -84,3 +84,11 @@ footer { flex-wrap:wrap; }
 .countdown { width:100%; text-align:center; padding:1.8rem 0 1.2rem; }
 .countdown span { display:block; color:var(--accent); margin-bottom:.45rem; }
 .countdown strong { font:normal clamp(1.4rem,4vw,2.1rem) Georgia,serif; font-variant-numeric:tabular-nums; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .album .star {
+    rotate: var(--star-angle, 0deg);
+    filter: brightness(var(--star-light, 1));
+    transition: rotate .38s ease-out, filter .38s ease-out;
+  }
+}
