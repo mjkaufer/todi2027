@@ -150,3 +150,7 @@ nav div a[href^="#"]:is(:hover, :focus-visible)::after {
   #faqs header h2 { align-self: start; }
   #faqs .spritz { grid-column: 2; grid-row: 1 / 3; width: 100%; margin: 0; padding-bottom: .65rem; }
 }
+@media (min-width: 701px) {
+  .section-print.venue { width: min(100%, 31rem); }
+  .section-print.spritz { width: min(90%, 23rem); }
+}
