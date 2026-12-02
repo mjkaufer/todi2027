@@ -70,6 +70,7 @@ let scrollFrame = 0;
 function updatePhotoFan() {
   scrollFrame = 0;
   const progress = Math.min(1, Math.max(0, -hero.getBoundingClientRect().top / hero.offsetHeight));
+  album.style.setProperty('--scroll-progress', progress);
   album.style.setProperty('--fan', progress * 4 + 'deg');
 }
 function queuePhotoFan() {

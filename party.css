@@ -100,3 +100,10 @@ footer { flex-wrap:wrap; }
 }
 .album .first { transform-origin: bottom left; }
 .album .second { transform-origin: bottom right; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .album .heart {
+    scale: calc(1 + .3 * var(--scroll-progress, 0));
+    opacity: calc(1 - .2 * var(--scroll-progress, 0));
+  }
+}
