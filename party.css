@@ -5,7 +5,7 @@ main { display:block; padding:0; }
 .hero { display:grid; grid-template-columns:1.06fr 1fr; gap:3%; align-items:center; padding:clamp(2.5rem,5vw,5rem) 0; }
 h1 { font-family:Georgia,serif; font-weight:400; font-size:clamp(3.5rem,7.1vw,7.2rem); letter-spacing:-.025em; line-height:1.04; }
 h1 i { font-size:.74em; margin-right:.03em; }
-.monogram img { width:3.4rem; height:3.9rem; object-fit:contain; animation:reveal 1.4s ease-out both; }
+.monogram img { width:3.4rem; height:3.9rem; object-fit:contain; }
 nav { padding:.65rem 0; }
 .nav-rsvp { border:1px solid; border-radius:2rem; padding:.45rem .9rem; }
 main section { padding:clamp(2.5rem,6vw,5rem) 0; border-top:1px solid #62494a55; scroll-margin-top:1rem; }
@@ -26,7 +26,6 @@ summary { cursor:pointer; font-weight:650; }
 .album .second { animation-delay:-3s; }
 .spark { position:fixed; z-index:8; pointer-events:none; color:#865d53; animation:glint .65s ease-out forwards; }
 .tilt { display:none; }
-@keyframes reveal { from{clip-path:inset(0 0 100% 0);opacity:0} to{clip-path:inset(0);opacity:1} }
 @keyframes drift { to{translate:0 -4px;rotate:1.2deg} }
 @keyframes glint { to{translate:0 -12px;scale:.4;opacity:0} }
 @media(max-width:800px){.events{grid-template-columns:1fr 1fr}}
